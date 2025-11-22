@@ -1,0 +1,6 @@
+--- Timeframe Selection ---
+1: Last 24 Hours (Daily Report)
+2: Last 7 Days (Weekly Report)
+3: Last 30 Days (Monthly Report)
+4: Custom number of days
+Enter choice (1/2/3/4): 
